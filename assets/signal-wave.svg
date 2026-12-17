@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 75">
+  <rect width="900" height="75" rx="5" fill="#080D18"/>
+  <path d="M0 38 H120 L150 15 H260 L290 38 H410 L440 58 H560 L590 38 H710 L740 15 H900"
+        fill="none" stroke="#173047" stroke-width="2"/>
+  <path d="M0 38 H120 L150 15 H260 L290 38 H410 L440 58 H560 L590 38 H710 L740 15 H900"
+        fill="none" stroke="#00D9FF" stroke-width="2"
+        stroke-dasharray="35 25">
+    <animate attributeName="stroke-dashoffset"
+             from="0" to="-120" dur="3s" repeatCount="indefinite"/>
+  </path>
+  <g fill="#00D9FF">
+    <circle cx="150" cy="15" r="3"/>
+    <circle cx="290" cy="38" r="3"/>
+    <circle cx="440" cy="58" r="3"/>
+    <circle cx="740" cy="15" r="3"/>
+  </g>
+  <circle cx="590" cy="38" r="5" fill="none" stroke="#00D9FF">
+    <animate attributeName="r" values="4;10;4" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+</svg>
